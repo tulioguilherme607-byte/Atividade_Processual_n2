@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho de compras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Carrinho de compras</h1>
+    <p class="descricao">Confira os produtos, suas quantidades e os valores.</p>
+
+    <section class="card">
+      <h2>Subtotal de cada item</h2>
+      <ul id="subtotais"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Itens no carrinho (quantidade maior que zero)</h2>
+      <ul id="levados"></ul>
+    </section>
+
+    <section class="card total-card">
+      <h2>Total a pagar</h2>
+      <p id="total"></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
